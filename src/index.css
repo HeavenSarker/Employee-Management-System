@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+
+#tasklist {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+#tasklist::-webkit-scrollbar {
+  display: none;
+}
